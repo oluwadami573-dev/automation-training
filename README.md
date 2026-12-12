@@ -14,3 +14,16 @@ This repository documents my journey into technical development and automation.
 ## Goal
 
 To understand how to build, deploy and manage automation systems independently.
+
+## Current Progress
+
+- [x] Linux installation and setup
+- [x] Linux filesystem navigation
+- [x] Git installation and configuration
+- [x] Local Git repository
+- [x] GitHub connection
+- [x] First Git push
+- [ ] Docker fundamentals
+- [ ] PostgreSQL and Supabase
+- [ ] Render deployment
+- [ ] n8n deployment
